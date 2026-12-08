@@ -125,6 +125,51 @@
       outline: 2px solid #7A563A;
       outline-offset: 2px;
     }
+
+    /* TWO SOULS — WINTER EDITION */
+    :root {
+      --winter-pine:#18392f; --winter-pine-deep:#102820;
+      --winter-burgundy:#702b38; --winter-gold:#c5a36a;
+      --winter-ivory:#fffaf1; --winter-berry:#9a4550;
+    }
+    body { background-image: radial-gradient(ellipse at 8% 12%, rgba(197,163,106,.075), transparent 28%), radial-gradient(ellipse at 92% 34%, rgba(24,57,47,.055), transparent 30%); }
+    .winter-topline { background:linear-gradient(90deg,#102820,#1b4034 48%,#102820); border-bottom:1px solid rgba(197,163,106,.35); }
+    .winter-brand-mark { position:relative; }
+    .winter-brand-mark:after { content:"✦"; position:absolute; right:-7px; top:-8px; color:#c5a36a; font-size:12px; text-shadow:0 0 10px #c5a36a; }
+    .winter-ribbon { background:linear-gradient(100deg,#17392f,#244a3b 52%,#17392f); color:#fffaf1; border-block:1px solid rgba(197,163,106,.45); }
+    .winter-ribbon .winter-dot { color:#d7bb83; }
+    .winter-hero { isolation:isolate; }
+    .winter-hero:before { content:""; position:absolute; inset:0; z-index:-1; pointer-events:none; background:radial-gradient(ellipse at 78% 18%,rgba(197,163,106,.14),transparent 36%),linear-gradient(135deg,rgba(24,57,47,.035),transparent 55%); }
+    .winter-kicker { background:#e8eee7!important; border-color:#cbd8cc!important; color:#244a3b!important; }
+    .winter-kicker .winter-dot { background:#9a4550!important; }
+    .winter-cta { background:var(--winter-pine)!important; box-shadow:0 10px 26px rgba(16,40,32,.17); }
+    .winter-cta:hover { background:var(--winter-pine-deep)!important; transform:translateY(-2px); }
+    .winter-secondary { border-color:#d5c5a6!important; background:#f5f0e6!important; }
+    .winter-divider { height:22px; display:flex; align-items:center; justify-content:center; gap:12px; color:#b28c54; letter-spacing:.55em; font-size:11px; overflow:hidden; }
+    .winter-divider:before,.winter-divider:after { content:""; height:1px; flex:1; max-width:180px; background:linear-gradient(90deg,transparent,#c5a36a,transparent); }
+    .winter-section { position:relative; overflow:hidden; background:linear-gradient(135deg,#f7f3eb,#fffaf2 48%,#f0eee5); }
+    .winter-section:before { content:""; position:absolute; inset:0; pointer-events:none; opacity:.28; background-image:radial-gradient(circle at 8% 20%,#c5a36a 0 1px,transparent 1.8px),radial-gradient(circle at 88% 75%,#8a9a88 0 1px,transparent 1.8px); background-size:43px 43px,61px 61px; }
+    .winter-special-card { position:relative; overflow:hidden; background:#fffdf8; border:1px solid #e4d9c7; border-radius:20px; box-shadow:0 10px 32px rgba(39,31,22,.06); transition:transform .35s ease,box-shadow .35s ease; }
+    .winter-special-card:hover { transform:translateY(-5px); box-shadow:0 18px 38px rgba(39,31,22,.12); }
+    .winter-special-card img { transition:transform .8s cubic-bezier(.2,.7,.2,1); }
+    .winter-special-card:hover img { transform:scale(1.055); }
+    .winter-concept-tag { display:inline-flex; align-items:center; gap:7px; padding:6px 10px; border-radius:999px; background:#f3e9df; color:#763a3d; border:1px solid #e7d3c8; font-size:10px; font-weight:800; letter-spacing:.08em; text-transform:uppercase; }
+    .winter-combo-card { border:1px solid rgba(197,163,106,.4); background:rgba(255,253,248,.82); border-radius:16px; padding:17px; }
+    .winter-lights { height:14px; position:relative; margin:0 auto; max-width:540px; opacity:.9; background:repeating-linear-gradient(90deg,transparent 0 29px,rgba(67,83,61,.6) 29px 31px,transparent 31px 58px); }
+    .winter-lights:after { content:""; position:absolute; inset:5px 0 auto; height:8px; background:radial-gradient(circle,#e7c77e 0 2px,transparent 3px) 0 0/58px 8px repeat-x; filter:drop-shadow(0 0 5px #d4ad61); animation:twinkle 3.8s ease-in-out infinite alternate; }
+    @keyframes twinkle { from{opacity:.45} to{opacity:1} }
+    .winter-footer { background:linear-gradient(135deg,#102820,#18392f 55%,#241b19)!important; }
+    .snow-layer { position:fixed; inset:0; z-index:35; pointer-events:none; overflow:hidden; contain:strict; }
+    .snowflake { position:absolute; top:-20px; color:rgba(255,255,255,.78); text-shadow:0 0 7px rgba(255,255,255,.45); animation:snow-fall linear infinite; will-change:transform; }
+    @keyframes snow-fall { to { transform:translate3d(var(--drift),110vh,0) rotate(300deg); } }
+    .snow-toggle { position:fixed; right:14px; bottom:14px; z-index:39; border:1px solid rgba(197,163,106,.55); background:rgba(16,40,32,.94); color:#fffaf1; border-radius:999px; padding:9px 13px; font-size:11px; font-weight:700; box-shadow:0 6px 20px rgba(0,0,0,.16); }
+    .seasonal-note { color:#75634d; font-size:11px; line-height:1.6; }
+    @media (prefers-reduced-motion:reduce) {
+      .snow-layer,.winter-lights:after { display:none!important; }
+      .winter-special-card,.winter-special-card img { transition:none!important; }
+    }
+    @media(max-width:640px) { .snow-toggle { right:10px; bottom:10px; padding:8px 11px; } }
+
   </style>
 </head>
 <body class="antialiased selection:bg-brass selection:text-white">
@@ -155,6 +200,13 @@
     </div>
   </div>
 
+  <!-- WINTER SEASONAL ANNOUNCEMENT -->
+  <div class="winter-ribbon text-center py-2 px-4 text-[10px] sm:text-xs tracking-[.12em] uppercase font-semibold">
+    <span class="winter-dot">✦</span>
+    <span data-i18n="winter_announcement">Sărbători cu gust de acasă • O iarnă caldă la Two Souls Café</span>
+    <span class="winter-dot">✦</span>
+  </div>
+
   <!-- STICKY NAVIGATION -->
   <header class="sticky top-0 z-40 glass-nav border-b border-sand/90">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -162,7 +214,7 @@
         
         <!-- Brand Identity -->
         <a href="#top" class="flex items-center gap-2.5 sm:gap-3 group min-w-0">
-          <div class="w-10 h-10 rounded-xl bg-walnut text-cream flex items-center justify-center font-editorial text-xl font-bold tracking-wider shadow-sm group-hover:bg-oak transition-colors shrink-0">
+          <div class="winter-brand-mark w-10 h-10 rounded-xl bg-walnut text-cream flex items-center justify-center font-editorial text-xl font-bold tracking-wider shadow-sm group-hover:bg-oak transition-colors shrink-0">
             TS
           </div>
           <div class="truncate">
@@ -177,6 +229,7 @@
 
         <!-- Desktop Navigation -->
         <nav aria-label="Navigație principală" class="hidden xl:flex items-center gap-7 text-sm font-semibold text-walnut">
+          <a href="#christmas" data-i18n="nav_winter" class="text-[#8b6840] hover:text-[#17392f] transition-colors">Crăciun</a>
           <a href="#menu" data-i18n="nav_menu" class="hover:text-oak transition-colors">Meniu</a>
           <a href="#combos" data-i18n="nav_combos" class="hover:text-oak transition-colors">Combo &amp; Oferte</a>
           <a href="#about" data-i18n="nav_about" class="hover:text-oak transition-colors">Despre Noi</a>
@@ -227,6 +280,7 @@
 
     <!-- Mobile Navigation Drawer -->
     <div id="mobile-menu" class="hidden xl:hidden bg-cream border-t border-sand px-4 pt-3 pb-6 space-y-2 shadow-soft">
+      <a href="#christmas" onclick="toggleMobileMenu()" data-i18n="nav_winter" class="block px-4 py-3 rounded-xl text-sm font-semibold text-[#8b6840] hover:bg-linen">Crăciun</a>
       <a href="#menu" onclick="toggleMobileMenu()" data-i18n="nav_menu" class="block px-4 py-3 rounded-xl text-sm font-semibold text-walnut hover:bg-linen">Meniu</a>
       <a href="#combos" onclick="toggleMobileMenu()" data-i18n="nav_combos" class="block px-4 py-3 rounded-xl text-sm font-semibold text-walnut hover:bg-linen">Combo &amp; Oferte</a>
       <a href="#about" onclick="toggleMobileMenu()" data-i18n="nav_about" class="block px-4 py-3 rounded-xl text-sm font-semibold text-walnut hover:bg-linen">Despre Noi</a>
@@ -247,14 +301,14 @@
   <main id="main-content">
 
     <!-- 1. EDITORIAL HERO SECTION -->
-    <section id="top" class="relative pt-8 pb-14 sm:pt-14 sm:pb-22 lg:pt-20 lg:pb-24 overflow-hidden">
+    <section id="top" class="winter-hero relative pt-8 pb-14 sm:pt-14 sm:pb-22 lg:pt-20 lg:pb-24 overflow-hidden">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           
           <!-- Editorial Copy -->
           <div class="lg:col-span-6 space-y-6">
-            <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-linen border border-sand text-oak text-xs font-bold tracking-wider uppercase">
-              <span class="w-1.5 h-1.5 rounded-full bg-oak"></span>
+            <div class="winter-kicker inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-linen border border-sand text-oak text-xs font-bold tracking-wider uppercase">
+              <span class="winter-dot w-1.5 h-1.5 rounded-full bg-oak"></span>
               <span data-i18n="hero_eyebrow">Oradea, Bihor • Cafenea de Specialitate &amp; Bucătărie</span>
             </div>
 
@@ -268,10 +322,10 @@
 
             <!-- Hero CTAs -->
             <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-1">
-              <a href="#menu" data-i18n="hero_cta_primary" class="inline-flex items-center justify-center min-h-[48px] px-7 py-3.5 rounded-xl bg-walnut hover:bg-espresso text-cream font-semibold text-sm tracking-wide shadow-soft transition-all">
+              <a href="#menu" data-i18n="hero_cta_primary" class="winter-cta inline-flex items-center justify-center min-h-[48px] px-7 py-3.5 rounded-xl bg-walnut hover:bg-espresso text-cream font-semibold text-sm tracking-wide shadow-soft transition-all">
                 Explorează Meniul Complet
               </a>
-              <a href="#combos" data-i18n="hero_cta_secondary" class="inline-flex items-center justify-center min-h-[48px] px-7 py-3.5 rounded-xl bg-linen hover:bg-sand/80 text-walnut border border-sand font-semibold text-sm tracking-wide transition-all">
+              <a href="#combos" data-i18n="hero_cta_secondary" class="winter-secondary inline-flex items-center justify-center min-h-[48px] px-7 py-3.5 rounded-xl bg-linen hover:bg-sand/80 text-walnut border border-sand font-semibold text-sm tracking-wide transition-all">
                 Vezi Pachetele Combo
               </a>
             </div>
@@ -332,6 +386,45 @@
           </div>
 
         </div>
+      </div>
+    </section>
+
+    <div class="winter-lights" aria-hidden="true"></div>
+
+    <!-- CHRISTMAS SPECIALS — CONCEPTS ONLY UNTIL OWNER CONFIRMATION -->
+    <section id="christmas" class="winter-section py-16 sm:py-20">
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="winter-divider mb-5" aria-hidden="true">✦ ❄ ✦</div>
+        <div class="text-center max-w-3xl mx-auto mb-10">
+          <span class="text-[10px] sm:text-xs font-bold uppercase tracking-[.25em] text-[#8b6840]" data-i18n="winter_eyebrow">Sezonul sărbătorilor • Oradea</span>
+          <h2 class="font-editorial text-4xl sm:text-5xl lg:text-6xl font-semibold text-[#17392f] mt-3" data-i18n="winter_title">Un strop de magie în fiecare înghițitură</h2>
+          <p class="text-sm sm:text-base text-[#55483b] leading-relaxed mt-4" data-i18n="winter_intro">Inspirat de aromele iernii și de serile tihnite europene. Descoperă ideile noastre festive — pregătite ca propuneri sezoniere, nu ca produse confirmate.</p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <article class="winter-special-card">
+            <div class="h-48 overflow-hidden"><img loading="lazy" src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?auto=format&fit=crop&w=700&q=82" alt="Cappuccino într-o ceașcă ceramică, atmosferă de iarnă" class="w-full h-full object-cover"></div>
+            <div class="p-5"><span class="winter-concept-tag" data-i18n="winter_concept">Concept sezonier</span><h3 class="font-editorial text-2xl font-bold text-[#17392f] mt-3" data-i18n="winter_item_1">Christmas Cappuccino</h3><p class="text-xs text-[#67594a] mt-2 leading-relaxed" data-i18n="winter_item_desc_1">O idee festivă pentru pauza ta de cafea.</p></div>
+          </article>
+          <article class="winter-special-card">
+            <div class="h-48 overflow-hidden"><img loading="lazy" src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=700&q=82" alt="Latte cald într-o cafenea confortabilă" class="w-full h-full object-cover"></div>
+            <div class="p-5"><span class="winter-concept-tag" data-i18n="winter_concept">Concept sezonier</span><h3 class="font-editorial text-2xl font-bold text-[#17392f] mt-3" data-i18n="winter_item_2">Gingerbread Latte</h3><p class="text-xs text-[#67594a] mt-2 leading-relaxed" data-i18n="winter_item_desc_2">O propunere inspirată de parfumul sărbătorilor.</p></div>
+          </article>
+          <article class="winter-special-card">
+            <div class="h-48 overflow-hidden"><img loading="lazy" src="https://images.unsplash.com/photo-1542990253-0b8be4c9a7b2?auto=format&fit=crop&w=700&q=82" alt="Ciocolată caldă bogată" class="w-full h-full object-cover"></div>
+            <div class="p-5"><span class="winter-concept-tag" data-i18n="winter_concept">Concept sezonier</span><h3 class="font-editorial text-2xl font-bold text-[#17392f] mt-3" data-i18n="winter_item_3">Cinnamon Hot Chocolate</h3><p class="text-xs text-[#67594a] mt-2 leading-relaxed" data-i18n="winter_item_desc_3">O idee reconfortantă pentru zilele reci.</p></div>
+          </article>
+          <article class="winter-special-card">
+            <div class="h-48 overflow-hidden"><img loading="lazy" src="https://images.unsplash.com/photo-1562376552-0d160a2f238d?auto=format&fit=crop&w=700&q=82" alt="Vafe belgiene prezentate elegant" class="w-full h-full object-cover"></div>
+            <div class="p-5"><span class="winter-concept-tag" data-i18n="winter_concept">Concept sezonier</span><h3 class="font-editorial text-2xl font-bold text-[#17392f] mt-3" data-i18n="winter_item_4">Vanilla Cinnamon Waffles</h3><p class="text-xs text-[#67594a] mt-2 leading-relaxed" data-i18n="winter_item_desc_4">O reinterpretare de iarnă a unui desert îndrăgit.</p></div>
+          </article>
+        </div>
+        <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+          <div class="winter-combo-card"><div class="text-xl">☕ ✦ 🍰</div><h3 class="font-editorial text-xl font-bold text-[#17392f] mt-2" data-i18n="winter_combo_1">Cafea + desert festiv</h3><p class="text-xs text-[#67594a] mt-1" data-i18n="winter_combo_desc">Experiență combo propusă</p></div>
+          <div class="winter-combo-card"><div class="text-xl">🍫 ✦ 🧇</div><h3 class="font-editorial text-xl font-bold text-[#17392f] mt-2" data-i18n="winter_combo_2">Ciocolată caldă + vafe</h3><p class="text-xs text-[#67594a] mt-1" data-i18n="winter_combo_desc">Experiență combo propusă</p></div>
+          <div class="winter-combo-card"><div class="text-xl">🥐 ✦ ☕</div><h3 class="font-editorial text-xl font-bold text-[#17392f] mt-2" data-i18n="winter_combo_3">Mic dejun de iarnă</h3><p class="text-xs text-[#67594a] mt-1" data-i18n="winter_combo_desc">Experiență combo propusă</p></div>
+          <div class="winter-combo-card"><div class="text-xl">🎁 ✦ 🍪</div><h3 class="font-editorial text-xl font-bold text-[#17392f] mt-2" data-i18n="winter_combo_4">Cutie de împărțit</h3><p class="text-xs text-[#67594a] mt-1" data-i18n="winter_combo_desc">Experiență combo propusă</p></div>
+        </div>
+        <p class="seasonal-note text-center mt-6" data-i18n="winter_disclaimer">Propuneri conceptuale — rețetele, ingredientele, alergenii, prețurile și disponibilitatea trebuie confirmate și configurate de cafenea. Nu pot fi comandate din această prezentare.</p>
       </div>
     </section>
 
@@ -651,7 +744,7 @@
   </main>
 
   <!-- FOOTER WITH ROMANIAN LEGAL & GDPR COMPLIANCE LINKS -->
-  <footer class="bg-espresso text-cream/90 pt-14 pb-10 border-t border-walnut">
+  <footer class="winter-footer bg-espresso text-cream/90 pt-14 pb-10 border-t border-walnut">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid grid-cols-1 md:grid-cols-4 gap-8 pb-10 border-b border-walnut">
         <div class="md:col-span-2 space-y-3">
@@ -967,6 +1060,29 @@
     // 2. COMPLETE ROMANIAN (PRIMARY) & ENGLISH (SECONDARY) DICTIONARY
     const I18N = {
       ro: {
+        winter_announcement: "Sărbători cu gust de acasă • O iarnă caldă la Two Souls Café",
+        nav_winter: "Crăciun",
+        winter_eyebrow: "Sezonul sărbătorilor • Oradea",
+        winter_title: "Un strop de magie în fiecare înghițitură",
+        winter_intro: "Inspirat de aromele iernii și de serile tihnite europene. Descoperă ideile noastre festive — pregătite ca propuneri sezoniere, nu ca produse confirmate.",
+        winter_concept: "Concept sezonier",
+        winter_item_1: "Christmas Cappuccino",
+        winter_item_desc_1: "O idee festivă pentru pauza ta de cafea.",
+        winter_item_2: "Gingerbread Latte",
+        winter_item_desc_2: "O propunere inspirată de parfumul sărbătorilor.",
+        winter_item_3: "Cinnamon Hot Chocolate",
+        winter_item_desc_3: "O idee reconfortantă pentru zilele reci.",
+        winter_item_4: "Vanilla Cinnamon Waffles",
+        winter_item_desc_4: "O reinterpretare de iarnă a unui desert îndrăgit.",
+        winter_combo_1: "Cafea + desert festiv",
+        winter_combo_2: "Ciocolată caldă + vafe",
+        winter_combo_3: "Mic dejun de iarnă",
+        winter_combo_4: "Cutie de împărțit",
+        winter_combo_desc: "Experiență combo propusă",
+        winter_disclaimer: "Propuneri conceptuale — rețetele, ingredientele, alergenii, prețurile și disponibilitatea trebuie confirmate și configurate de cafenea. Nu pot fi comandate din această prezentare.",
+        snow_on: "Ninsoare: activată",
+        snow_off: "Ninsoare: oprită",
+
         top_banner: "Previzualizare Oficială Oradea • Prețurile în EUR (€) sunt orientative. Sistem de comenzi în Mod Demonstrativ (Fără plăți reale).",
         track_order_btn: "Urmărește Comanda",
         nav_menu: "Meniu",
@@ -976,11 +1092,11 @@
         nav_location: "Locație & Contact",
         nav_admin: "Panou Parteneri",
         nav_order: "Comandă",
-        hero_eyebrow: "Oradea, Bihor • Cafenea de Specialitate & Bucătărie",
-        hero_title: "Cafea de Specialitate, Burgeri Artizanali și Patiserie Europeană în Oradea.",
-        hero_subtitle: "Fondată de partenerii de afaceri Shiva și Kimmy, Two Souls Café reunește espresso-ul prăjit cu precizie, preparatele calde pregătite pe loc și deserturile belgiene într-o atmosferă caldă cu accente naturale de nuc și in.",
-        hero_cta_primary: "Explorează Meniul Complet",
-        hero_cta_secondary: "Vezi Pachetele Combo",
+        hero_eyebrow: "Oradea, Bihor • O cafenea îmbrăcată în spiritul Crăciunului",
+        hero_title: "Magia Crăciunului, servită cu cafea și căldură în Oradea.",
+        hero_subtitle: "În decembrie, Two Souls Café îmbracă spiritul ospitalității europene în lumini calde, cafea de specialitate și inspirație dulce de iarnă. Un loc pentru momente tihnite, întâlniri dragi și bucuria sărbătorilor.",
+        hero_cta_primary: "Descoperă meniul",
+        hero_cta_secondary: "Descoperă ideile de Crăciun",
         stat_1: "Arabica de Specialitate",
         stat_2: "Categorii Culinare",
         stat_3: "Transparență Alergeni",
@@ -1053,6 +1169,29 @@
         rev_submit: "Trimite spre Moderare"
       },
       en: {
+        winter_announcement: "A little festive warmth • A cosy winter at Two Souls Café",
+        nav_winter: "Christmas",
+        winter_eyebrow: "The festive season • Oradea",
+        winter_title: "A little magic in every sip",
+        winter_intro: "Inspired by winter flavours and intimate European evenings. Explore our festive ideas — presented as seasonal concepts, not confirmed menu items.",
+        winter_concept: "Seasonal concept",
+        winter_item_1: "Christmas Cappuccino",
+        winter_item_desc_1: "A festive idea for your coffee break.",
+        winter_item_2: "Gingerbread Latte",
+        winter_item_desc_2: "A seasonal proposal inspired by the scent of the holidays.",
+        winter_item_3: "Cinnamon Hot Chocolate",
+        winter_item_desc_3: "A comforting idea for colder days.",
+        winter_item_4: "Vanilla Cinnamon Waffles",
+        winter_item_desc_4: "A winter-inspired take on a much-loved dessert.",
+        winter_combo_1: "Coffee + festive dessert",
+        winter_combo_2: "Hot chocolate + waffles",
+        winter_combo_3: "Winter breakfast",
+        winter_combo_4: "Sharing box",
+        winter_combo_desc: "Suggested combo experience",
+        winter_disclaimer: "Concept ideas only — recipes, ingredients, allergens, prices and availability must be confirmed and configured by the café. These concepts cannot be ordered from this presentation.",
+        snow_on: "Snowfall: on",
+        snow_off: "Snowfall: off",
+
         top_banner: "Official Oradea Preview • EUR (€) prices are sample figures. Ordering operates in Demo Mode (No real payments charged).",
         track_order_btn: "Track Order",
         nav_menu: "Menu",
@@ -1062,11 +1201,11 @@
         nav_location: "Location & Contact",
         nav_admin: "Partner Portal",
         nav_order: "Order",
-        hero_eyebrow: "Oradea, Bihor • Specialty Café & Kitchen",
-        hero_title: "Specialty Coffee, Craft Burgers & European Patisserie in Oradea.",
-        hero_subtitle: "Founded by business partners Shiva and Kimmy, Two Souls Café brings together precision-roasted espresso, made-to-order hot plates, and Belgian desserts in a warm walnut-and-linen setting.",
-        hero_cta_primary: "Explore Full Menu",
-        hero_cta_secondary: "View Signature Combos",
+        hero_eyebrow: "Oradea, Bihor • A café wrapped in Christmas spirit",
+        hero_title: "Christmas warmth, served with coffee in Oradea.",
+        hero_subtitle: "In December, Two Souls Café dresses its European hospitality in warm lights, specialty coffee and sweet winter inspiration. A place for slow moments, dear company and the joy of the season.",
+        hero_cta_primary: "Explore the menu",
+        hero_cta_secondary: "Explore Christmas ideas",
         stat_1: "Specialty Arabica",
         stat_2: "Culinary Categories",
         stat_3: "Allergen Transparency",
@@ -3167,5 +3306,59 @@
       setLanguage(appState.lang || "ro");
     });
   </script>
+
+  <script>
+  (() => {
+    const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const saved = localStorage.getItem('tsc-winter-snow') !== 'off';
+    let enabled = saved && !reduceMotion;
+    let layer, button;
+    function label() {
+      if (!button) return;
+      const lang = document.documentElement.lang === 'en' ? 'en' : 'ro';
+      button.textContent = enabled ? (lang === 'en' ? '❄ Snowfall: on' : '❄ Ninsoare: activată') : (lang === 'en' ? '❄ Snowfall: off' : '❄ Ninsoare: oprită');
+      button.disabled = reduceMotion;
+      button.title = reduceMotion ? (lang === 'en' ? 'Disabled by your reduced-motion preference' : 'Dezactivată de preferința pentru mișcare redusă') : '';
+      button.setAttribute('aria-pressed', String(enabled));
+    }
+    function buildSnow() {
+      if (!layer) return;
+      layer.replaceChildren();
+      if (!enabled || document.hidden) return;
+      const count = window.innerWidth < 640 ? 18 : 34;
+      for (let i=0;i<count;i++) {
+        const flake=document.createElement('span');
+        flake.className='snowflake';
+        flake.textContent = i%5===0 ? '✧' : '•';
+        flake.style.left=(Math.random()*100)+'%';
+        flake.style.opacity=(.28+Math.random()*.5).toFixed(2);
+        flake.style.fontSize=(5+Math.random()*7)+'px';
+        flake.style.setProperty('--drift',(Math.random()*90-45)+'px');
+        flake.style.animationDuration=(15+Math.random()*19)+'s';
+        flake.style.animationDelay=(-Math.random()*28)+'s';
+        layer.appendChild(flake);
+      }
+    }
+    function toggle() {
+      if (reduceMotion) return;
+      enabled=!enabled;
+      localStorage.setItem('tsc-winter-snow',enabled?'on':'off');
+      buildSnow(); label();
+    }
+    function init() {
+      layer=document.createElement('div'); layer.className='snow-layer'; layer.setAttribute('aria-hidden','true');
+      button=document.createElement('button'); button.className='snow-toggle'; button.type='button'; button.addEventListener('click',toggle);
+      button.addEventListener('keydown',e=>{if(e.key==='Escape') button.blur();});
+      document.body.append(layer,button); buildSnow(); label();
+      window.addEventListener('resize',buildSnow,{passive:true});
+      document.addEventListener('visibilitychange',buildSnow);
+      window.addEventListener('storage',e=>{if(e.key==='tsc-winter-snow'){enabled=e.newValue!=='off'&&!reduceMotion;buildSnow();label();}});
+      const langObserver=new MutationObserver(label);
+      langObserver.observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+    }
+    if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init,{once:true}); else init();
+  })();
+  </script>
+
 </body>
 </html>
